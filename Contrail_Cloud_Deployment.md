@@ -44,8 +44,10 @@ Control & Data network internal VIP = Management Network Virtual IP address  <--
 Please note currently due to a bug ,you cannot specify different VIPs for internal and external. In addition, this VIP IP must be routable so in my case, I had chosen an IP from mgmt network. 
 
 Kolla Globals : If you have non HA setup ,
- 
+
+``` 
 enable_haproxy    yes
+```
 
 If you have HA setup , this value will be automatically set to yes. 
 
