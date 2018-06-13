@@ -39,6 +39,8 @@ CONTROL_NODES = This is the data interface of the contrail-controller
 
 Step 4: Select the contrail-control node 
 
+![](https://github.com/kratna888/OVS_Contrail/blob/master/Select_Controller_Node.png)
+
 Step 5: Select the orchestration node; check the advanced option 
 
 ```
