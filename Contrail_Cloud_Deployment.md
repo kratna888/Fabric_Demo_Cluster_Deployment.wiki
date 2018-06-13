@@ -31,7 +31,11 @@ insecure = check this box
 Contrail Version = ocata-5-0-82
 
 Default vRouter Gateway = leave this empty 
-Encap Priority = VXLAN, MPLSoUDP, MPLSoGRE
+**Encap Priority = VXLAN, MPLSoUDP, MPLSoGRE**
+***
+
+***
+
 ```
 
 Step 3: Check Advanced Options
